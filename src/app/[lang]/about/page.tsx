@@ -50,7 +50,7 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
             <p className="eyebrow">{a.history.eyebrow}</p>
             <h2 className="display display-lg mt-5">{a.history.title}</h2>
             <div className="mt-10">
-              <LegacyArt label={t.home.intro.imgAlt} caption={t.home.intro.imgCaption} />
+              <LegacyArt label={t.home.intro.imgAlt} caption={t.home.intro.imgCaption} lang={lang} />
             </div>
           </Reveal>
           <Reveal from="end" delay={0.1} className="lg:col-span-7 lg:pt-16">

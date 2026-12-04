@@ -34,7 +34,7 @@ While `showReviewFlags` is `true` in `src/content/site.ts`, unverified data show
 - Descriptions for **Hardware, Building Materials, Paint & Coating, Power Tools, Safety Products** are one-line and generic because the brochure gives only their names. Product lists exist in the brochure only for Electrical and Plumbing.
 
 ## Imagery
-- Hero and page headers use the glass-tower photo from the brochure cover; the "25 years of excellence" panel is now a CSS/SVG panel: red/burgundy/black field with a metallic gold numeral, hexagon outline and year ruler (gold added at the client's request) (the brochure page 2 artwork said 24 and appeared AI-generated, so it was dropped).
+- Hero and page headers use the glass-tower photo from the brochure cover; the "25 years of excellence" panel is now a round SVG anniversary medal: scalloped gold edge, red/burgundy face, metallic gold numeral and ribbon tails (gold added at the client's request) (the brochure page 2 artwork said 24 and appeared AI-generated, so it was dropped).
 - Product photos are cropped from the brochure's hexagon grids (≈240 px). Higher-resolution originals will look sharper on large screens.
 - No photography exists for Hardware, Building Materials, Paint, Power Tools or Safety — they use the brochure's own line icons. Supply photos to upgrade these.
 - Brand logos are small raster images from the brochure (shown on white at modest size). Vector/high-res logos from brand owners are recommended.
