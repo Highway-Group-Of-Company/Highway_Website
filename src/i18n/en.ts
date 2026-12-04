@@ -3,13 +3,13 @@ export const en = {
     siteName: "HIGH WAY Group of Company",
     defaultTitle: "HIGH WAY Group of Company — Electrical, Lighting, Hardware & Building Materials, UAE",
     description:
-      "HIGH WAY Group of Company is a UAE electrical and mechanical solutions group — 24 years of legacy, 7 strategic outlets and a complete range of electrical, lighting, hardware, plumbing, building materials, paints, power tools and safety products.",
+      "HIGH WAY Group of Company is a UAE electrical and mechanical solutions group — 25 years of legacy, 7 strategic outlets and a complete range of electrical, lighting, hardware, plumbing, building materials, paints, power tools and safety products.",
     ogLocale: "en_AE",
     pages: {
       about: {
         title: "About Us",
         description:
-          "A premier UAE conglomerate with a 24-year legacy of excellence, serving retail and wholesale markets through 7 strategic outlets.",
+          "A premier UAE conglomerate with a 25-year legacy of excellence, serving retail and wholesale markets through 7 strategic outlets.",
       },
       products: {
         title: "Products & Solutions",
@@ -74,7 +74,7 @@ export const en = {
     divisions: "Divisions",
     contact: "Contact",
     tagline: "Company powering project building the future....",
-    about: "A UAE electrical and mechanical solutions group with a 24-year legacy.",
+    about: "A UAE electrical and mechanical solutions group with a 25-year legacy.",
     rights: "© 2026 HIGH WAY Group of Company. All rights reserved.",
     trademarks: "Third-party brand names and logos belong to their respective owners.",
     abuDhabiUae: "Abu Dhabi – UAE",
@@ -92,12 +92,13 @@ export const en = {
     intro: {
       eyebrow: "About the group",
       titleA: "A premier UAE conglomerate with a ",
-      titleB: "24-year",
+      titleB: "25-year",
       titleC: " legacy of excellence",
       p1: "Highway Electrical Equipment LLC specialises in sourcing and distributing advanced, technology-driven electrical products, backed by modern after-sales service.",
       p2: "Operating 7 strategic outlets, we serve retail and wholesale markets with a premium portfolio that includes high-grade cables, advanced light fittings, building materials, paints and specialised accessories.",
       cta: "Our story",
-      imgAlt: "24 years of excellence",
+      imgAlt: "25 years of excellence",
+      imgCaption: "Years of excellence",
     },
     divisions: {
       eyebrow: "Core competencies",
@@ -134,8 +135,8 @@ export const en = {
 
   strengths: [
     {
-      title: "A 24-year legacy",
-      body: "A premier UAE conglomerate built on 24 years of excellence in sourcing and distributing electrical products.",
+      title: "A 25-year legacy",
+      body: "A premier UAE conglomerate built on 25 years of excellence in sourcing and distributing electrical products.",
     },
     {
       title: "7 strategic outlets",
@@ -164,12 +165,12 @@ export const en = {
       eyebrow: "About us",
       titleA: "A legacy of ",
       titleB: "excellence",
-      lede: "Highway Electrical Equipment LLC is a premier UAE conglomerate with a 24-year legacy, specialising in advanced, technology-driven electrical products.",
+      lede: "Highway Electrical Equipment LLC is a premier UAE conglomerate with a 25-year legacy, specialising in advanced, technology-driven electrical products.",
     },
     history: {
       eyebrow: "Our history",
-      title: "24 years of excellence",
-      lede: "Highway Electrical Equipment LLC is a premier UAE conglomerate with a 24-year legacy of excellence.",
+      title: "25 years of excellence",
+      lede: "Highway Electrical Equipment LLC is a premier UAE conglomerate with a 25-year legacy of excellence.",
       p1: "We specialise in sourcing and distributing advanced, technology-driven electrical products, backed by modern after-sales service.",
       p2: "Operating 7 strategic outlets, we serve retail and wholesale markets with a premium portfolio that includes high-grade cables, advanced light fittings, building materials, paints and specialised accessories.",
     },

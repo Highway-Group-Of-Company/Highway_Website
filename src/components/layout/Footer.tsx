@@ -27,7 +27,7 @@ export function Footer({ lang, t }: { lang: Locale; t: Dictionary }) {
               </>
             ) : (
               <>
-                {site.legalName} — a UAE electrical and mechanical solutions group with a 24-year legacy.
+                {site.legalName} — a UAE electrical and mechanical solutions group with a 25-year legacy.
               </>
             )}
           </p>

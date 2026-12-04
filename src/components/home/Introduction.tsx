@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { LegacyArt } from "@/components/ui/LegacyArt";
 import { Container } from "@/components/ui/Container";
 import { LinkButton } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
@@ -35,13 +35,7 @@ export function Introduction({ lang, t }: { lang: Locale; t: Dictionary }) {
         <Reveal from="wipe" delay={0.15} className="lg:col-span-6">
           <div className="relative">
             <div className="cut-both [--cut:3.5rem] relative aspect-[3/2] overflow-hidden bg-burgundy">
-              <Image
-                src="/images/24-years.jpg"
-                alt={i.imgAlt}
-                fill
-                sizes="(min-width: 1024px) 50vw, 100vw"
-                className="object-cover"
-              />
+              <LegacyArt label={i.imgAlt} caption={i.imgCaption} sizes="(min-width: 1024px) 50vw, 100vw" />
             </div>
             <div className="absolute -bottom-5 start-0 h-1.5 w-1/3 bg-brand" aria-hidden />
           </div>

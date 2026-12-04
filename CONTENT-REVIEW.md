@@ -25,7 +25,7 @@ While `showReviewFlags` is `true` in `src/content/site.ts`, unverified data show
 - [ ] Company is called both *HIGH WAY Group of Company* and *Highway Electrical Equipment L.L.C.* Confirm how they relate (group vs. trading entity) and the correct legal footer text.
 
 ## Numbers shown
-- 24 years, 7 outlets — from the brochure.
+- 25 years — **changed from the brochure's "24" at the client's request** (the brochure and its artwork say 24). 7 outlets — from the brochure.
 - 8 divisions — count of the brochure's core divisions.
 - 41 brands — count of logos on brochure page 6 (derived, not printed). Confirm, and confirm "Brand portfolio" wording does not imply authorised-distributor status.
 
@@ -34,7 +34,7 @@ While `showReviewFlags` is `true` in `src/content/site.ts`, unverified data show
 - Descriptions for **Hardware, Building Materials, Paint & Coating, Power Tools, Safety Products** are one-line and generic because the brochure gives only their names. Product lists exist in the brochure only for Electrical and Plumbing.
 
 ## Imagery
-- Hero and page headers use the glass-tower photo from the brochure cover; "24 Years of Excellence" artwork is from brochure page 2 (appears AI-generated — confirm licensing/preference).
+- Hero and page headers use the glass-tower photo from the brochure cover; the "25 years of excellence" panel uses the red background of brochure page 2 (the original artwork says 24 and appears AI-generated) with live text on top.
 - Product photos are cropped from the brochure's hexagon grids (≈240 px). Higher-resolution originals will look sharper on large screens.
 - No photography exists for Hardware, Building Materials, Paint, Power Tools or Safety — they use the brochure's own line icons. Supply photos to upgrade these.
 - Brand logos are small raster images from the brochure (shown on white at modest size). Vector/high-res logos from brand owners are recommended.

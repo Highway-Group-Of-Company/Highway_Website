@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import { notFound } from "next/navigation";
 import { PageHero } from "@/components/ui/PageHero";
+import { LegacyArt } from "@/components/ui/LegacyArt";
 import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
 import { LinkButton } from "@/components/ui/Button";
@@ -50,13 +50,7 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
             <p className="eyebrow">{a.history.eyebrow}</p>
             <h2 className="display display-lg mt-5">{a.history.title}</h2>
             <div className="cut-both [--cut:3rem] relative mt-10 aspect-[3/2] overflow-hidden bg-burgundy">
-              <Image
-                src="/images/24-years.jpg"
-                alt={t.home.intro.imgAlt}
-                fill
-                sizes="(min-width: 1024px) 40vw, 100vw"
-                className="object-cover"
-              />
+              <LegacyArt label={t.home.intro.imgAlt} caption={t.home.intro.imgCaption} sizes="(min-width: 1024px) 40vw, 100vw" />
             </div>
           </Reveal>
           <Reveal from="end" delay={0.1} className="lg:col-span-7 lg:pt-16">

@@ -19,7 +19,7 @@ export const site = {
    */
   showReviewFlags: true,
   facts: {
-    legacyYears: 24,
+    legacyYears: 25,
     outlets: 7,
     divisions: 8,
   },
