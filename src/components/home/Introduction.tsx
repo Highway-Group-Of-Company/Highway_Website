@@ -34,7 +34,7 @@ export function Introduction({ lang, t }: { lang: Locale; t: Dictionary }) {
 
         <Reveal from="wipe" delay={0.15} className="lg:col-span-6">
           <div className="relative">
-            <LegacyArt label={i.imgAlt} caption={i.imgCaption} lang={lang} />
+            <LegacyArt label={i.imgAlt} caption={i.imgCaption} />
           </div>
         </Reveal>
       </Container>
