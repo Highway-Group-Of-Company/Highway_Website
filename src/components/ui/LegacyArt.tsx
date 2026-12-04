@@ -2,8 +2,6 @@ import { site } from "@/content/site";
 
 const GOLD = "bg-gradient-to-b from-[#fff1b8] via-[#e2b44a] to-[#8f5f12]";
 
-export type LegacyStat = { value: number; label: string };
-
 /**
  * "25 years" feature panel. Layered red / burgundy / black field with the brand
  * hexagon texture, concentric gold rings, a metallic gold numeral with a slow
@@ -12,11 +10,9 @@ export type LegacyStat = { value: number; label: string };
 export function LegacyArt({
   label,
   caption,
-  stats,
 }: {
   label: string;
   caption: string;
-  stats: LegacyStat[];
   sizes?: string;
 }) {
   const years = site.facts.legacyYears;
@@ -61,31 +57,21 @@ export function LegacyArt({
         <polygon points="100,28 172,69 172,161 100,202 28,161 28,69" stroke="#e2b44a" strokeOpacity="0.4" />
       </svg>
 
-      <div aria-hidden className="absolute inset-0 flex flex-col justify-between px-[8%] pb-[7%] pt-[8%]">
-        {/* caption */}
-        <div className="flex items-center gap-4">
-          <span className={`h-0.5 w-12 ${GOLD}`} />
-          <span className="font-display text-[clamp(0.6rem,1.3vw,0.85rem)] font-bold uppercase tracking-[0.32em] text-[#f6e3a1]">
-            {caption}
-          </span>
-        </div>
-
+      <div aria-hidden className="absolute inset-0 flex flex-col justify-center px-[8%]">
         {/* numeral */}
-        <div className="relative -my-1 leading-none">
-          <span className="display gold-shine block pb-[0.04em] text-[clamp(6.5rem,23vw,15.5rem)] leading-[0.8] tracking-[-0.04em] [filter:drop-shadow(0_10px_24px_rgba(0,0,0,0.55))]">
+        <div className="relative leading-none">
+          <span className="display gold-shine block pb-[0.04em] text-[clamp(8rem,31vw,21rem)] leading-[0.78] tracking-[-0.05em] [filter:drop-shadow(0_12px_28px_rgba(0,0,0,0.55))]">
             {years}
           </span>
         </div>
 
-        {/* stats strip */}
-        <dl className="grid max-w-[78%] grid-cols-3 border-t border-[#e2b44a]/50 pt-3">
-          {stats.map((s) => (
-            <div key={s.label} className="border-s border-[#e2b44a]/25 ps-3 first:border-s-0 first:ps-0 sm:ps-4">
-              <dd className={`display bg-clip-text text-[clamp(1.1rem,2.6vw,1.9rem)] leading-none text-transparent ${GOLD}`}>{s.value}</dd>
-              <dt className="mt-1 text-[clamp(0.5rem,1vw,0.68rem)] uppercase leading-tight tracking-[0.1em] text-white/70">{s.label}</dt>
-            </div>
-          ))}
-        </dl>
+        {/* caption */}
+        <div className="mt-[4%] flex items-center gap-4">
+          <span className={`h-0.5 w-[14%] ${GOLD}`} />
+          <span className="font-display text-[clamp(0.7rem,1.9vw,1.25rem)] font-bold uppercase tracking-[0.3em] text-[#f6e3a1]">
+            {caption}
+          </span>
+        </div>
       </div>
     </div>
   );

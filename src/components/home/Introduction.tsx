@@ -2,8 +2,6 @@ import { LegacyArt } from "@/components/ui/LegacyArt";
 import { Container } from "@/components/ui/Container";
 import { LinkButton } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
-import { brands } from "@/content/brands";
-import { site } from "@/content/site";
 import { href, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/en";
 
@@ -39,11 +37,6 @@ export function Introduction({ lang, t }: { lang: Locale; t: Dictionary }) {
             <LegacyArt
               label={i.imgAlt}
               caption={i.imgCaption}
-              stats={[
-                { value: site.facts.outlets, label: t.common.outlets },
-                { value: site.facts.divisions, label: t.common.divisions },
-                { value: brands.length, label: t.common.brandsInPortfolio },
-              ]}
             />
           </div>
         </Reveal>

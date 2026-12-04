@@ -7,7 +7,6 @@ import { Reveal } from "@/components/ui/Reveal";
 import { LinkButton } from "@/components/ui/Button";
 import { CountUp } from "@/components/ui/CountUp";
 import { DivisionIcon } from "@/components/ui/DivisionIcon";
-import { brands } from "@/content/brands";
 import { divisions } from "@/content/divisions";
 import { site } from "@/content/site";
 import { href, isLocale } from "@/i18n/config";
@@ -54,11 +53,6 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
               <LegacyArt
                 label={t.home.intro.imgAlt}
                 caption={t.home.intro.imgCaption}
-                stats={[
-                  { value: site.facts.outlets, label: t.common.outlets },
-                  { value: site.facts.divisions, label: t.common.divisions },
-                  { value: brands.length, label: t.common.brandsInPortfolio },
-                ]}
               />
             </div>
           </Reveal>
