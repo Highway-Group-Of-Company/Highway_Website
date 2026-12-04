@@ -20,7 +20,7 @@ export function LegacyArt({
     <div
       role="img"
       aria-label={label}
-      className="on-dark cut-both relative isolate aspect-[3/2] w-full overflow-hidden [--cut:3rem] bg-[#1a0507]"
+      className="on-dark cut-both relative isolate aspect-[3/2] w-full [container-type:inline-size] overflow-hidden [--cut:3rem] bg-[#1a0507]"
     >
       {/* colour field */}
       <div
@@ -60,7 +60,7 @@ export function LegacyArt({
       <div aria-hidden className="absolute inset-0 flex flex-col justify-center px-[8%]">
         {/* numeral */}
         <div className="relative leading-none">
-          <span className="display gold-shine block pb-[0.04em] text-[clamp(8rem,31vw,21rem)] leading-[0.78] tracking-[-0.05em] [filter:drop-shadow(0_12px_28px_rgba(0,0,0,0.55))]">
+          <span className="display gold-shine block pb-[0.04em] text-[clamp(4rem,42cqw,21rem)] leading-[0.78] tracking-[-0.05em] [filter:drop-shadow(0_12px_28px_rgba(0,0,0,0.55))]">
             {years}
           </span>
         </div>
@@ -68,7 +68,7 @@ export function LegacyArt({
         {/* caption */}
         <div className="mt-[4%] flex items-center gap-4">
           <span className={`h-0.5 w-[14%] ${GOLD}`} />
-          <span className="font-display text-[clamp(0.7rem,1.9vw,1.25rem)] font-bold uppercase tracking-[0.3em] text-[#f6e3a1]">
+          <span className="font-display whitespace-nowrap text-[clamp(0.55rem,3cqw,1.25rem)] font-bold uppercase tracking-[0.3em] text-[#f6e3a1]">
             {caption}
           </span>
         </div>
