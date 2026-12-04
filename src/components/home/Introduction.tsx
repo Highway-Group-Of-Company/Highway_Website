@@ -34,10 +34,7 @@ export function Introduction({ lang, t }: { lang: Locale; t: Dictionary }) {
 
         <Reveal from="wipe" delay={0.15} className="lg:col-span-6">
           <div className="relative">
-            <div className="cut-both [--cut:3.5rem] relative aspect-[3/2] overflow-hidden bg-burgundy">
-              <LegacyArt label={i.imgAlt} caption={i.imgCaption} />
-            </div>
-            <div className="absolute -bottom-5 start-0 h-1.5 w-1/3 bg-brand" aria-hidden />
+            <LegacyArt label={i.imgAlt} caption={i.imgCaption} />
           </div>
         </Reveal>
       </Container>
