@@ -17,7 +17,7 @@ export const site = {
    * "Verify" tag so it cannot be published unnoticed. Set to false once the
    * client has confirmed every item in CONTENT-REVIEW.md.
    */
-  showReviewFlags: true,
+  showReviewFlags: false,
   facts: {
     legacyYears: 25,
     outlets: 7,
