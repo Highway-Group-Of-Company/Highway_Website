@@ -23,6 +23,8 @@ export type Branch = {
   fax?: string;
   poBox?: string;
   email: string;
+  /** Exact Google Maps link supplied by the client; falls back to an address search. */
+  map?: string;
   /** Free-text flags shown in the review tag tooltip. */
   review?: string;
 };
@@ -42,6 +44,7 @@ export const branches: Branch[] = [
   },
   {
     slug: "hazza-bin-zayed-street",
+    map: "https://maps.app.goo.gl/YxRVZvgXi1y6yZWz5",
     region: "abu-dhabi",
     address: { en: ["Opp. Bus Stand, near Speed Mobile Shop", "Hazza Bin Zayed Street", "Abu Dhabi – U.A.E."], ar: ["مقابل موقف الحافلات، بالقرب من Speed Mobile Shop", "شارع هزاع بن زايد", "أبوظبي – الإمارات"] },
     area: { en: "Hazza Bin Zayed Street", ar: "شارع هزاع بن زايد" },
@@ -50,6 +53,7 @@ export const branches: Branch[] = [
   },
   {
     slug: "al-marfa",
+    map: "https://maps.app.goo.gl/JXrsR77trifsxKk98",
     region: "al-dhafra",
     address: { en: ["MR 1 Sector, Al Marfa", "Al Dhafra Region", "Abu Dhabi, U.A.E"], ar: ["قطاع MR 1، المرفأ", "منطقة الظفرة", "أبوظبي، الإمارات"] },
     area: { en: "Al Marfa, Al Dhafra", ar: "المرفأ، الظفرة" },
@@ -59,6 +63,7 @@ export const branches: Branch[] = [
   },
   {
     slug: "muroor-road",
+    map: "https://maps.app.goo.gl/WTR2hYjx4N7FFUJf8",
     region: "abu-dhabi",
     address: { en: ["Muroor Road, Opp Zayed University", "Abu Dhabi – UAE"], ar: ["شارع المرور، مقابل جامعة زايد", "أبوظبي – الإمارات"] },
     area: { en: "Muroor Road", ar: "شارع المرور" },
@@ -67,6 +72,7 @@ export const branches: Branch[] = [
   },
   {
     slug: "mohammed-bin-zayed-city",
+    map: "https://maps.app.goo.gl/k633FN2gFmQZbP9Z7",
     region: "abu-dhabi",
     address: { en: ["Sector ME 10, Wadi Al Mikhaylfah St. 14", "Mohammed Bin Zayed City", "Abu Dhabi – U.A.E."], ar: ["قطاع ME 10، Wadi Al Mikhaylfah St. 14", "مدينة محمد بن زايد", "أبوظبي – الإمارات"] },
     area: { en: "Mohammed Bin Zayed City", ar: "مدينة محمد بن زايد" },
@@ -76,6 +82,7 @@ export const branches: Branch[] = [
   },
   {
     slug: "khalidiya",
+    map: "https://maps.app.goo.gl/GAUPnqXaNRdyN1uy5",
     region: "abu-dhabi",
     address: { en: ["Near Hatta Smokers Accessories", "Khalidiya, Abu Dhabi – U.A.E."], ar: ["بالقرب من Hatta Smokers Accessories", "الخالدية، أبوظبي – الإمارات"] },
     area: { en: "Khalidiya", ar: "الخالدية" },
@@ -85,6 +92,7 @@ export const branches: Branch[] = [
   },
   {
     slug: "madinat-zayed",
+    map: "https://maps.app.goo.gl/fDQgeq9oq2pWB2Dj6",
     region: "al-dhafra",
     address: { en: ["Madinat Zayed, Al Dhafra Region", "Abu Dhabi – United Arab Emirates"], ar: ["مدينة زايد، منطقة الظفرة", "أبوظبي – الإمارات العربية المتحدة"] },
     area: { en: "Madinat Zayed, Al Dhafra", ar: "مدينة زايد، الظفرة" },
@@ -94,6 +102,7 @@ export const branches: Branch[] = [
 ];
 
 export const mapsUrl = (b: Branch) =>
+  b.map ??
   `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
     ["Highway Electrical Equipment", ...b.address.en].join(", "),
   )}`;
