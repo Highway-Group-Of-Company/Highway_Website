@@ -27,7 +27,7 @@ While `showReviewFlags` is `true` in `src/content/site.ts`, unverified data show
 ## Numbers shown
 - 25 years — **changed from the brochure's "24" at the client's request** (the brochure and its artwork say 24). 7 outlets — from the brochure.
 - 8 divisions — count of the brochure's core divisions.
-- 41 brands — count of logos on brochure page 6 (derived, not printed). Confirm, and confirm "Brand portfolio" wording does not imply authorised-distributor status.
+- 42 brands — count of logos on brochure page 6 (derived, not printed). Confirm, and confirm "Brand portfolio" wording does not imply authorised-distributor status. Bosch added later from a logo supplied by the client (not in the brochure).
 
 ## Not in the brochure — deliberately omitted
 - Company values, timeline/milestones, certifications, awards, project references, testimonials, product specifications, and any per-division brand mapping.

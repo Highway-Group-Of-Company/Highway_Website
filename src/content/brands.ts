@@ -19,6 +19,7 @@ export const brands: Brand[] = [
   { slug: "terminator", name: "Terminator", logo: "/brands/terminator.png", width: 282, height: 65 },
   { slug: "makita", name: "Makita", logo: "/brands/makita.png", width: 256, height: 256 },
   { slug: "dewalt", name: "DeWalt", logo: "/brands/dewalt.png", width: 256, height: 256 },
+  { slug: "bosch", name: "Bosch", logo: "/brands/bosch.png", width: 520, height: 116 },
   { slug: "total", name: "Total", logo: "/brands/total.png", width: 225, height: 225 },
   { slug: "black-decker", name: "Black+Decker", logo: "/brands/black-decker.png", width: 220, height: 113 },
   { slug: "clarke", name: "Clarke", logo: "/brands/clarke.png", width: 216, height: 115 },
