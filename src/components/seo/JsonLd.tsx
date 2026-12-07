@@ -1,29 +1,35 @@
 import { site } from "@/content/site";
-import type { Locale } from "@/i18n/config";
 
 /**
- * Organization + WebSite structured data, built only from facts already published on the site.
- * Branch-level (LocalBusiness) markup is intentionally absent until the branch details are verified.
+ * Organization + WebSite structured data for the homepage only.
+ *
+ * - Identical in every language, so each entity has exactly one name and one URL.
+ * - `url` is the canonical homepage (the same URL the homepage declares in <link rel="canonical">),
+ *   as Google's site-name guidelines require.
+ * - Built only from facts already published on the site; no social profiles, addresses or phone numbers.
  */
-export function JsonLd({ lang, name }: { lang: Locale; name: string }) {
+export function JsonLd() {
+  const home = `${site.url}/en`;
   const graph = {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "Organization",
         "@id": `${site.url}/#organization`,
-        name,
+        name: site.name,
+        alternateName: "HIGH WAY Group",
         legalName: site.legalName,
-        url: `${site.url}/${lang}`,
+        url: home,
         logo: `${site.url}/brand/highway-lockup.png`,
         email: site.hq.email,
       },
       {
         "@type": "WebSite",
         "@id": `${site.url}/#website`,
-        name,
-        url: `${site.url}/${lang}`,
-        inLanguage: lang,
+        name: site.name,
+        alternateName: "HIGH WAY Group",
+        url: home,
+        inLanguage: ["en", "ar"],
         publisher: { "@id": `${site.url}/#organization` },
       },
     ],

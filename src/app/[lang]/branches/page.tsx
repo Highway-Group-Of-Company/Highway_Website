@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import Link from "next/link";
 import { PageHero } from "@/components/ui/PageHero";
 import { Container } from "@/components/ui/Container";
 import { BranchCard } from "@/components/branches/BranchCard";
 import { branches, type Region } from "@/content/branches";
-import { isLocale } from "@/i18n/config";
+import { href, isLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { pageMetadata } from "@/i18n/metadata";
 
@@ -31,7 +32,17 @@ export default async function BranchesPage({ params }: PageProps<"/[lang]/branch
             {h.titleA}<span className="text-brand-bright">{h.titleB}</span>
           </>
         }
-        lede={h.lede}
+        lede={
+          <>
+            <Link
+              href={href(lang, "/")}
+              className="underline decoration-white/40 underline-offset-4 transition-colors hover:decoration-white"
+            >
+              {t.meta.siteName}
+            </Link>
+            {h.ledeAfter}
+          </>
+        }
       />
 
       <section className="py-20 sm:py-28">

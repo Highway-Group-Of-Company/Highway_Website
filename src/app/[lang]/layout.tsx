@@ -8,7 +8,6 @@ import { TopBar } from "@/components/layout/TopBar";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { MotionProvider } from "@/components/ui/Reveal";
-import { JsonLd } from "@/components/seo/JsonLd";
 
 export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
@@ -51,7 +50,6 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
         )}
       </head>
       <body className="flex min-h-screen flex-col">
-        <JsonLd lang={lang} name={t.meta.siteName} />
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-[100] focus:bg-brand focus:px-4 focus:py-3 focus:text-white"

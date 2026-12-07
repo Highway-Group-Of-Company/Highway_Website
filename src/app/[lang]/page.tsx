@@ -8,6 +8,7 @@ import { BrandsPreview } from "@/components/home/BrandsPreview";
 import { Strengths } from "@/components/home/Strengths";
 import { BranchesPreview } from "@/components/home/BranchesPreview";
 import { ContactCTA } from "@/components/home/ContactCTA";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { isLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { pageMetadata } from "@/i18n/metadata";
@@ -24,6 +25,7 @@ export default async function HomePage({ params }: PageProps<"/[lang]">) {
   const t = await getDictionary(lang);
   return (
     <>
+      <JsonLd />
       <Hero lang={lang} t={t} />
       <Introduction lang={lang} t={t} />
       <DivisionsSection lang={lang} t={t} />

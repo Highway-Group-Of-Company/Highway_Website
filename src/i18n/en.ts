@@ -2,9 +2,9 @@ export const en = {
   meta: {
     siteName: "HIGH WAY Group of Company",
     titleSuffix: "HIGH WAY Group",
-    defaultTitle: "Electrical Equipment Supplier Abu Dhabi | HIGH WAY Group",
+    defaultTitle: "HIGH WAY Group of Company | Electrical Equipment Supplier Abu Dhabi",
     description:
-      "Electrical equipment supplier in Abu Dhabi, UAE. Wholesale and retail electrical, lighting, hardware and building materials from 7 outlets.",
+      "HIGH WAY Group of Company, an electrical equipment supplier in Abu Dhabi, UAE. Wholesale and retail electrical, lighting, hardware and building materials.",
     ogLocale: "en_AE",
     pages: {
       about: {
@@ -83,7 +83,7 @@ export const en = {
 
   home: {
     hero: {
-      eyebrow: "Electrical equipment supplier in Abu Dhabi, UAE",
+      eyebrow: "HIGH WAY Group of Company – Electrical equipment supplier in Abu Dhabi, UAE",
       line1: "Powering projects.",
       line2: "Building the future.",
       lede: "A premier UAE conglomerate supplying advanced electrical, lighting, hardware, plumbing and building-materials solutions to retail and wholesale markets.",
@@ -231,7 +231,7 @@ export const en = {
       eyebrow: "Branches in Abu Dhabi & Al Dhafra",
       titleA: "Find your nearest ",
       titleB: "outlet",
-      lede: "Seven strategic outlets serving retail and wholesale customers across Abu Dhabi and the Al Dhafra Region.",
+      ledeAfter: "’s seven strategic outlets serve retail and wholesale customers across Abu Dhabi and the Al Dhafra Region.",
     },
     regionsNav: "Regions",
     regions: { "abu-dhabi": "Abu Dhabi", "al-dhafra": "Al Dhafra Region" },
