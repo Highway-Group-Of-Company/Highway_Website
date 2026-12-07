@@ -37,7 +37,6 @@ export const branches: Branch[] = [
     address: { en: ["Hamdan Street – Ziyani", "Abu Dhabi – UAE"], ar: ["شارع حمدان – الزياني", "أبوظبي – الإمارات"] },
     area: { en: "Hamdan Street, Ziyani", ar: "شارع حمدان، الزياني" },
     phones: [{ kind: "tel", display: "02-671 6128", href: "+97126716128" }],
-    fax: "02-671 5129",
     poBox: "51935",
     email: "highwayelectricaleqp@gmail.com",
     review: "Brochure lists this as the 'Contact Us' office; confirm it is the 7th branch.",
