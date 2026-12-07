@@ -10,8 +10,15 @@ export const site = {
   legalName: "Highway Electrical Equipment L.L.C.",
   /** Official positioning line, exactly as printed in the brochure. */
   officialTagline: "Company powering project building the future....",
-  /** Set NEXT_PUBLIC_SITE_URL in production. Falls back to localhost for builds. */
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+  /**
+   * Canonical origin (used by sitemap.xml, robots.txt, canonical and Open Graph URLs).
+   * Set NEXT_PUBLIC_SITE_URL to override. Production builds without it fall back to the
+   * live domain so a missing variable can never publish localhost URLs to search engines.
+   */
+  url: (
+    process.env.NEXT_PUBLIC_SITE_URL ??
+    (process.env.NODE_ENV === "production" ? "https://highwayelectricaleqp.com" : "http://localhost:3000")
+  ).replace(/\/+$/, ""),
   /**
    * While true, unverified data (branch details, emails) shows a small
    * "Verify" tag so it cannot be published unnoticed. Set to false once the
