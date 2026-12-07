@@ -31,8 +31,10 @@ export function Hero({ lang, t }: { lang: Locale; t: Dictionary }) {
 
       <Container className="relative z-10 flex flex-1 items-center py-20 lg:py-28">
         <div className="max-w-none">
-          <p className="eyebrow rise">{t.home.hero.eyebrow}</p>
-          <h1 className="display display-xl mt-7">
+          {/* The eyebrow lives inside the H1 so the page heading carries the primary keyword; it keeps the eyebrow's own look. */}
+          <h1 className="display display-xl">
+            <span className="eyebrow rise mb-7 flex text-wrap leading-[1.65] rtl:leading-[1.85]">{t.home.hero.eyebrow}</span>
+            <span className="sr-only">. </span>
             <span className="rise block" style={{ "--d": "0.1s" } as React.CSSProperties}>
               {t.home.hero.line1}
             </span>

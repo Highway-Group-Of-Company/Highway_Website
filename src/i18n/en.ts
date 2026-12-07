@@ -1,9 +1,9 @@
 export const en = {
   meta: {
     siteName: "HIGH WAY Group of Company",
-    defaultTitle: "HIGH WAY Group of Company — Electrical, Lighting, Hardware & Building Materials, UAE",
+    defaultTitle: "Electrical Equipment Supplier Abu Dhabi | HIGH WAY Group",
     description:
-      "HIGH WAY Group of Company is a UAE electrical and mechanical solutions group — 25 years of legacy, 7 strategic outlets and a complete range of electrical, lighting, hardware, plumbing, building materials, paints, power tools and safety products.",
+      "Electrical equipment supplier in Abu Dhabi, UAE. Wholesale and retail electrical, lighting, hardware and building materials from 7 outlets.",
     ogLocale: "en_AE",
     pages: {
       about: {
@@ -82,7 +82,7 @@ export const en = {
 
   home: {
     hero: {
-      eyebrow: "Highway Electrical Equipment L.L.C. · Abu Dhabi, UAE",
+      eyebrow: "Electrical equipment supplier in Abu Dhabi, UAE",
       line1: "Powering projects.",
       line2: "Building the future.",
       lede: "A premier UAE conglomerate supplying advanced electrical, lighting, hardware, plumbing and building-materials solutions to retail and wholesale markets.",
@@ -94,7 +94,7 @@ export const en = {
       titleA: "A premier UAE conglomerate with a ",
       titleB: "25-year",
       titleC: " legacy of excellence",
-      p1: "Highway Electrical Equipment LLC specialises in sourcing and distributing advanced, technology-driven electrical products, backed by modern after-sales service.",
+      p1: "Highway Electrical Equipment LLC specialises in sourcing and distributing advanced, technology-driven electrical equipment, backed by modern after-sales service.",
       p2: "Operating 7 strategic outlets, we serve retail and wholesale markets with a premium portfolio that includes high-grade cables, advanced light fittings, building materials, paints and specialised accessories.",
       cta: "Our story",
       imgAlt: "25 years of excellence",
@@ -122,7 +122,7 @@ export const en = {
     branches: {
       eyebrow: "Branches & locations",
       title: "Seven outlets across Abu Dhabi",
-      lede: "Serving retail and wholesale customers from Abu Dhabi city to the Al Dhafra Region.",
+      lede: "Wholesale and retail electrical, hardware and building materials outlets from Abu Dhabi city to the Al Dhafra Region.",
       cta: "Find a branch",
     },
     cta: {
