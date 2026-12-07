@@ -15,6 +15,14 @@ export function proxy(request: NextRequest) {
   const hasLocale = locales.some((l) => pathname === `/${l}` || pathname.startsWith(`/${l}/`));
   if (hasLocale) return NextResponse.next();
 
+  // "/EN/products" -> "/en/products" (the language prefix is matched case-insensitively).
+  const [, first = "", ...rest] = pathname.split("/");
+  if (locales.some((l) => l === first.toLowerCase())) {
+    const fixed = request.nextUrl.clone();
+    fixed.pathname = `/${[first.toLowerCase(), ...rest].join("/")}`;
+    return NextResponse.redirect(fixed, 308);
+  }
+
   const url = request.nextUrl.clone();
   url.pathname = `/${preferredLocale(request)}${pathname === "/" ? "" : pathname}`;
   return NextResponse.redirect(url);

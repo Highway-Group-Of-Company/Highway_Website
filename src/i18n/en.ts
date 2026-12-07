@@ -1,35 +1,36 @@
 export const en = {
   meta: {
     siteName: "HIGH WAY Group of Company",
+    titleSuffix: "HIGH WAY Group",
     defaultTitle: "Electrical Equipment Supplier Abu Dhabi | HIGH WAY Group",
     description:
       "Electrical equipment supplier in Abu Dhabi, UAE. Wholesale and retail electrical, lighting, hardware and building materials from 7 outlets.",
     ogLocale: "en_AE",
     pages: {
       about: {
-        title: "About Us",
+        title: "About Highway Electrical Equipment LLC",
         description:
-          "A premier UAE conglomerate with a 25-year legacy of excellence, serving retail and wholesale markets through 7 strategic outlets.",
+          "Highway Electrical Equipment LLC is a UAE group with a 25-year legacy, supplying electrical, hardware and building materials to retail and wholesale customers.",
       },
       products: {
-        title: "Products & Solutions",
+        title: "Electrical & Building Materials, Abu Dhabi",
         description:
-          "Eight core divisions: electrical lighting & control, control & automation panels, hardware, plumbing & sanitary, building materials, paint & coating solutions, power tools and safety products.",
+          "Eight divisions in Abu Dhabi: electrical lighting and control, panels, hardware, plumbing and sanitary, building materials, paints, power tools, safety.",
       },
       brands: {
-        title: "Brands",
+        title: "Electrical, Lighting & Plumbing Brands",
         description: (n: number) =>
-          `The HIGH WAY brand portfolio: ${n} brands across electrical, lighting, cables, tools, plumbing, building materials and paints.`,
+          `The ${n} brands in the HIGH WAY portfolio: cables, lighting, electrical equipment, tools, plumbing, building materials and paints. Abu Dhabi, UAE.`,
       },
       branches: {
-        title: "Branches",
+        title: "Branches in Abu Dhabi & Al Dhafra Region",
         description:
-          "Find a HIGH WAY outlet in Abu Dhabi and the Al Dhafra Region — addresses, phone numbers and directions.",
+          "Seven HIGH WAY branches for electrical, hardware and building materials across Abu Dhabi and Al Dhafra, with addresses, phone numbers and map links.",
       },
       contact: {
-        title: "Contact Us",
+        title: "Contact Us: Electrical Supplier in Abu Dhabi",
         description:
-          "Contact HIGH WAY Group of Company — head office details, branch contacts and an enquiry form for general and business enquiries.",
+          "Call, email or send an enquiry to Highway Electrical Equipment LLC on Hamdan Street, Abu Dhabi. Head office details and contact numbers for seven branches.",
       },
     },
   },
@@ -162,7 +163,7 @@ export const en = {
 
   about: {
     hero: {
-      eyebrow: "About us",
+      eyebrow: "About HIGH WAY Group of Company",
       titleA: "A legacy of ",
       titleB: "excellence",
       lede: "Highway Electrical Equipment LLC is a premier UAE conglomerate with a 25-year legacy, specialising in advanced, technology-driven electrical products.",
@@ -200,7 +201,7 @@ export const en = {
 
   products: {
     hero: {
-      eyebrow: "Products & solutions",
+      eyebrow: "Electrical, hardware & building materials",
       titleA: "Eight divisions, ",
       titleB: "one",
       titleC: " partner",
@@ -214,7 +215,7 @@ export const en = {
 
   brands: {
     hero: {
-      eyebrow: "Brand portfolio",
+      eyebrow: "Electrical, lighting & plumbing brands",
       titleA: "Brands you ",
       titleB: "know",
       lede: "A premium portfolio of recognised names across cables, lighting, electrical equipment, tools, plumbing, building materials and paints.",
@@ -227,7 +228,7 @@ export const en = {
 
   branches: {
     hero: {
-      eyebrow: "Branches & locations",
+      eyebrow: "Branches in Abu Dhabi & Al Dhafra",
       titleA: "Find your nearest ",
       titleB: "outlet",
       lede: "Seven strategic outlets serving retail and wholesale customers across Abu Dhabi and the Al Dhafra Region.",
@@ -241,7 +242,7 @@ export const en = {
 
   contact: {
     hero: {
-      eyebrow: "Contact us",
+      eyebrow: "Contact HIGH WAY in Abu Dhabi",
       titleA: "Let’s ",
       titleB: "talk",
       titleC: " business",

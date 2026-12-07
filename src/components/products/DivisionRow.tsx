@@ -50,7 +50,7 @@ export function DivisionRow({ division, index, lang, t }: { division: Division; 
 
           {division.items && (
             <div className="mt-8">
-              <h3 className="font-display text-xs font-bold uppercase tracking-[0.2em] text-steel">{t.products.range}</h3>
+              <h3 className="font-display text-xs font-bold uppercase tracking-[0.2em] text-steel">{division.name[lang]} · {t.products.range}</h3>
               <ul className="mt-4 flex max-w-2xl flex-wrap gap-y-2 text-[0.9375rem] text-[#333]">
                 {division.items[lang].map((item) => (
                   <li

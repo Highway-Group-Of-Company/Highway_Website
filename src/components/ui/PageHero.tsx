@@ -22,8 +22,12 @@ export function PageHero({ eyebrow, title, lede, image = "/images/hero-tower.jpg
       </div>
       <div className="absolute -bottom-px start-0 h-1.5 w-40 bg-brand" aria-hidden />
       <Container className="pb-20 pt-20 sm:pb-24 sm:pt-28 lg:pb-32 lg:pt-36">
-        <p className="eyebrow">{eyebrow}</p>
-        <h1 className="display display-xl mt-6 max-w-4xl">{title}</h1>
+        {/* The eyebrow lives inside the H1 so the page heading carries the page keyword; it keeps the eyebrow's own look. */}
+        <h1 className="display display-xl max-w-4xl">
+          <span className="eyebrow mb-6 flex text-wrap leading-[1.65] rtl:leading-[1.85]">{eyebrow}</span>
+          <span className="sr-only">. </span>
+          {title}
+        </h1>
         {lede && <p className="lede mt-8 max-w-2xl">{lede}</p>}
       </Container>
     </section>
