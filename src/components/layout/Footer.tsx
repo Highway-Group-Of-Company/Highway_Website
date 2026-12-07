@@ -76,10 +76,6 @@ export function Footer({ lang, t }: { lang: Locale; t: Dictionary }) {
               <a href={`tel:${site.hq.telHref}`} className={link}>
                 {t.common.tel} <bdi dir="ltr">{site.hq.tel}</bdi>
               </a>
-              <br />
-              <span className="text-white/60">
-                {t.common.fax} <bdi dir="ltr">{site.hq.fax}</bdi>
-              </span>
             </p>
             <p>
               <a href={`mailto:${site.hq.email}`} dir="ltr" className={`${link} inline-block break-all`}>
